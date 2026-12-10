@@ -1,0 +1,1 @@
+import{G as e,H as t,S as n,y as r}from"../modules/shiki-CeKaImh2.js";import{wt as i}from"../index-BXom6eoY.js";var a={},o={class:`slidev-layout center h-full grid place-content-center`},s={class:`my-auto`};function c(i,a){return t(),n(`div`,o,[r(`div`,s,[e(i.$slots,`default`)])])}var l=i(a,[[`render`,c]]);export{l as t};

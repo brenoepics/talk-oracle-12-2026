@@ -1,0 +1,1 @@
+var e=`/talk-oracle-12-2026/avatar.jpg`;export{e as t};
