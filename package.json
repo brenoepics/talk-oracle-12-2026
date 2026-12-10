@@ -7,7 +7,8 @@
     "build": "slidev build",
     "export": "slidev export --output palestra.pdf",
     "update-data": "node scripts/update-data.mjs",
-    "present": "(sleep 5; open http://localhost:3030/) & slidev slides.md --port 3030"
+    "present": "(sleep 5; open http://localhost:3030/) & slidev slides.md --port 3030",
+    "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
     "@slidev/cli": "^53.2.1",
