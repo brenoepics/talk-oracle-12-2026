@@ -1,0 +1,21 @@
+{
+  "name": "palestra-github-curriculo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export --output palestra.pdf",
+    "update-data": "node scripts/update-data.mjs",
+    "present": "(sleep 5; open http://localhost:3030/) & slidev slides.md --port 3030"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "playwright-chromium": "^1.65.2",
+    "qrcode": "^1.5.4"
+  }
+}

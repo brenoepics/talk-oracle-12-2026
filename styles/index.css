@@ -1,0 +1,78 @@
+/* Visual identity shared with the LinkedIn banner: flat indigo (from the profile photo), cream text, coral accents */
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap');
+
+:root {
+  --indigo: #2b3076;
+  --indigo-deep: #1d2157;
+  --cream: #f4efe4;
+  --coral: #ff6b6b;
+  --muted: rgba(244, 239, 228, .62);
+}
+
+.slidev-layout {
+  background: var(--indigo);
+  color: var(--cream);
+  font-family: 'Bricolage Grotesque', sans-serif;
+  padding: 2.6rem 3.5rem;
+}
+.slidev-layout::before {
+  content: "";
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(900px 420px at 85% 0%, rgba(255, 255, 255, .06), transparent 70%);
+}
+
+.slidev-layout h1, .slidev-layout h2 {
+  font-family: 'Instrument Serif', serif;
+  font-weight: 400;
+  letter-spacing: -.01em;
+  line-height: 1.02;
+  color: var(--cream);
+}
+.slidev-layout h1 { font-size: 3rem; margin-bottom: 1rem; }
+.slidev-layout h2 { font-size: 2.1rem; margin-bottom: .8rem; }
+.slidev-layout h1 em, .slidev-layout h2 em { color: var(--coral); }
+.slidev-layout h1 + p, .slidev-layout h2 + p { opacity: 1; }
+.slidev-layout p, .slidev-layout li { font-size: 1.05rem; line-height: 1.5; }
+.slidev-layout strong { color: #ffd2c8; font-weight: 600; }
+.slidev-layout a { color: var(--coral); border-bottom: 1px dashed currentColor; }
+.slidev-layout code { font-family: 'Martian Mono', monospace; }
+.slidev-layout :not(pre) > code { background: rgba(0, 0, 0, .22); color: #ffd2c8; padding: .1em .35em; border-radius: 4px; font-size: .85em; }
+.slidev-layout pre, .slidev-code-wrapper { border-radius: 10px !important; }
+.slidev-code { background: rgba(10, 12, 40, .55) !important; font-size: .9rem !important; line-height: 1.6 !important; }
+.slidev-code * { font-family: "Martian Mono", monospace !important; }
+.slidev-layout ul { list-style: none; padding-left: 0; }
+.slidev-layout ul li { position: relative; padding-left: 1.3rem; margin: .35rem 0; }
+.slidev-layout ul li::before { content: "→"; position: absolute; left: 0; color: var(--coral); font-family: 'Martian Mono', monospace; font-size: .85em; top: .1em; }
+
+/* helpers */
+.eyebrow { font-family: 'Martian Mono', monospace; font-size: .62rem; text-transform: lowercase; letter-spacing: .08em; color: var(--coral); margin-bottom: .6rem; }
+.hand { font-family: 'Gochi Hand', cursive; color: var(--coral); }
+.muted { color: var(--muted); }
+.mono { font-family: 'Martian Mono', monospace; }
+.big { font-family: 'Instrument Serif', serif; font-size: 6.5rem; line-height: .9; letter-spacing: -.03em; }
+.big em { color: var(--coral); }
+.card { border: 1px solid rgba(244, 239, 228, .18); border-radius: 12px; padding: 1rem 1.2rem; background: rgba(0, 0, 0, .14); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; }
+.tag { display: inline-block; font-family: 'Martian Mono', monospace; font-size: .55rem; padding: .15rem .55rem; border-radius: 999px; border: 1px solid rgba(244, 239, 228, .3); margin-right: .35rem; }
+.tag.hard { border-color: #8fb3ff; color: #bcd0ff; }
+.tag.soft { border-color: var(--coral); color: #ffc0b8; }
+.strike { text-decoration: line-through; text-decoration-color: var(--coral); text-decoration-thickness: 3px; opacity: .6; }
+.squiggle { text-decoration: underline wavy var(--coral); text-decoration-thickness: 2px; text-underline-offset: 8px; }
+
+/* cover */
+.slidev-layout.cover { display: flex; flex-direction: column; justify-content: center; }
+.slidev-layout.cover h1 { font-size: 3.6rem; max-width: 80%; }
+
+/* section dividers */
+.slidev-layout.section { display: flex; flex-direction: column; justify-content: center; background: var(--indigo-deep); }
+.slidev-layout.section h1 { font-size: 3.4rem; }
+
+/* page number */
+.slidev-page-num { font-family: 'Martian Mono', monospace; }
+
+/* slides com muito conteúdo (class: compact) */
+.slidev-layout.compact { padding-top: 2rem; padding-bottom: 2rem; }
+.slidev-layout.compact h1 { margin-bottom: .5rem; }
+.slidev-layout.compact .slidev-code { font-size: .72rem !important; line-height: 1.42 !important; }
+.slidev-layout.compact .card { padding: .7rem 1rem; }
